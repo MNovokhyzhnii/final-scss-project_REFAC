@@ -1,0 +1,33 @@
+@use "../scss/variables" as *;
+@use "../scss/mixins" as *;
+
+.tabs {
+  padding: 2rem 0;
+
+  &__controls {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+  }
+
+  &__btn {
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    background: #111827;
+    border: 1px solid #1f2937;
+    cursor: pointer;
+    @include focus-ring;
+    &.is-active {
+      background: $color-accent;
+      color: #fff;
+    }
+  }
+
+  &__pane {
+    display: none;
+  }
+  &__pane.is-active {
+    display: block;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "final-scss-project",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "validate:html": "npx html-validate 'index.html'",
+    "validate:css": "npx stylelint 'src/**/*.scss' --fix || true",
+    "predeploy": "vite build",
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "sass": "^1.77.0",
+    "vite": "^5.4.0",
+    "gh-pages": "^6.1.1"
+  }
+}
