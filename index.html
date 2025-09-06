@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Фінальний SCSS проєкт</title>
+    <link rel="icon" href="/favicon.ico" />
+    <script type="module" crossorigin src="/final-scss-project_REFAC/assets/index-Zv4FNeOz.js"></script>
+    <link rel="stylesheet" crossorigin href="/final-scss-project_REFAC/assets/index-rniJZZdX.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__row">
+        <a class="header__logo" href="#">Brand</a>
+        <button
+          class="burger"
+          aria-label="Меню"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="nav" class="nav" aria-label="Головне меню">
+          <a href="#" class="nav__link">Головна</a>
+          <a href="#about" class="nav__link">Про нас</a>
+          <a href="#contact" class="nav__link">Контакти</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Ваш заголовок із макета</h1>
+          <p>Короткий підзаголовок/опис.</p>
+          <a class="btn" href="#contact">Зв’язатися</a>
+        </div>
+      </section>
+
+      <section class="tabs container" id="about">
+        <div class="tabs__controls" role="tablist" aria-label="Інфоблоки">
+          <button
+            class="tabs__btn is-active"
+            role="tab"
+            aria-selected="true"
+            data-tab="1"
+          >
+            Розділ 1
+          </button>
+          <button
+            class="tabs__btn"
+            role="tab"
+            aria-selected="false"
+            data-tab="2"
+          >
+            Розділ 2
+          </button>
+          <button
+            class="tabs__btn"
+            role="tab"
+            aria-selected="false"
+            data-tab="3"
+          >
+            Розділ 3
+          </button>
+        </div>
+        <div class="tabs__panes">
+          <div class="tabs__pane is-active" role="tabpanel" data-pane="1">
+            Контент 1
+          </div>
+          <div class="tabs__pane" role="tabpanel" data-pane="2">Контент 2</div>
+          <div class="tabs__pane" role="tabpanel" data-pane="3">Контент 3</div>
+        </div>
+      </section>
+
+      <section class="slider container" aria-label="Галерея">
+        <button class="slider__prev" aria-label="Попередній">‹</button>
+        <div class="slider__track">
+          <div class="slide">Слайд 1</div>
+          <div class="slide">Слайд 2</div>
+          <div class="slide">Слайд 3</div>
+        </div>
+        <button class="slider__next" aria-label="Наступний">›</button>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">© 2025 Brand</div>
+    </footer>
+
+  </body>
+</html>
